@@ -1,0 +1,72 @@
+{
+    "carpetas_excluidas": [
+        "Temp",
+        "tmp",
+        "Backup",
+        "backups",
+        "__MACOSX",
+        "System Volume Information",
+        "$RECYCLE.BIN",
+        "Archivos Temporales"
+    ],
+    "rutas_completas_excluidas": [
+        "\\\\Labels-a\\LABELS AUDI\\KLN\\Derechas",
+        "\\\\Labels-a\\LABELS AUDI\\KLN\\Izquierdas",
+        "\\\\Labels-a\\LABELS AUDI\\KOOPS_PILLAR_C\\Derechas",
+        "\\\\Labels-a\\LABELS AUDI\\KOOPS_PILLAR_C\\Izquierdas",
+        "\\\\Labels-a\\LABELS AUDI\\KOOPS_PILLAR_D\\Derechas",
+        "\\\\Labels-a\\LABELS AUDI\\KOOPS_PILLAR_D\\Izquierdas",
+        "\\\\Labels-a\\LABELS AUDI\\KOOPS_HOUSING REAR\\DERECHAS",
+        "\\\\Labels-a\\LABELS AUDI\\KOOPS_HOUSING REAR\\IZQUIERDAS",
+        "\\\\Labels-a\\LABELS AUDI\\KOOPS_PILLAR_A\\DERECHAS",
+        "\\\\Labels-a\\LABELS AUDI\\KOOPS_PILLAR_A\\IZQUIERDAS",
+        "\\\\Labels-a\\LABELS AUDI\\KOOPS_PILLAR_B\\DERECHAS",
+        "\\\\Labels-a\\LABELS AUDI\\KOOPS_PILLAR_B\\IZQUIERDAS",
+        "\\\\Labels-a\\LABELS AUDI\\KOOPS_SWITCH",
+        "\\\\Labels-a\\LABELS AUDI\\KOOPS_TRUNK PART",
+        "\\Labels-a\\LABELS AUDI\\KOOPS_TRUNK PART_2",
+        "\\Labels-a\\LABELS AUDI\\KOOPS_TRUNK PART_3",
+        "\\\\Labels-a\\LABELS AUDI\\KOOPS_UPPER SHELL",
+        "\\\\Labels-a\\LABELS AUDI\\KOOPS_WAIST RAIL\\Derechas",
+        "\\\\Labels-a\\LABELS AUDI\\KOOPS_WAIST RAIL\\Izquierdas",
+        "\\Labels-a\\LABELS AUDI\\KOOPS_WAIST RAIL_2\\Derechas",
+	    "\\Labels-a\\LABELS AUDI\\KOOPS_WAIST RAIL_2\\Izquierdas",
+        "\\Labels-a\\LABELS AUDI\\KLN_2\\Derechas",
+        "\\Labels-a\\LABELS AUDI\\KLN_2\\Izquierdas",
+        "\\labels-a\\LABELS AUDI\\LABELS LEAR BACKPANEL"
+    ],
+    "mostrar_advertencia": true,
+    "tipo_etiqueta_permitido": {
+        "albaran_permitido": 1,
+        "color_permitido": "AZUL",
+        "color_bloqueado": "BLANCA"
+    },
+
+    "ventana_etiqueta_bloqueada": {
+        "titulo": "ETIQUETA NO PERMITIDA EN ESTA ESTACIÓN",
+        "color_borde": "#FF5252",
+        "grosor_borde": 3,
+        "imagen_azul": "imagenes/rollo_azul.png",
+        "imagen_blanca": "imagenes/rollo_blanco.png",
+        "icono_incorrecto": "imagenes/icono_x.png",
+        "icono_correcto": "imagenes/icono_check.png",
+        "ancho_rollo": 130,
+        "alto_rollo": 110,
+        "ancho_icono": 50,
+        "alto_icono": 50
+    },
+    
+
+
+    "rutas_protegidas": {
+        "proteger_todas_por_defecto": false,
+        "contraseña": "Sal4mandr4@1311",
+        "max_intentos": 3,
+        "mensaje_bloqueo": "ACCESO DENEGADO - RUTA PROTEGIDA",
+        "rutas": [
+                "\\\\labels-e\\LABELS OF\\AUDI\\Manual"
+
+        ],
+        "rutas_sin_contrasena": []
+    }
+}
