@@ -1,0 +1,62 @@
+
+import serial
+import serial.tools.list_ports
+import time
+
+BAUDIOS = 9600
+
+print("=" * 45)
+print("       MONITOR DE COMUNICACION ARDUINO")
+print("=" * 45)
+
+# Buscar puertos disponibles
+puertos = list(serial.tools.list_ports.comports())
+
+if not puertos:
+    print("No se encontraron puertos COM.")
+    input("Presiona ENTER para salir...")
+    exit()
+
+print("\nPuertos detectados:")
+
+for i, puerto in enumerate(puertos):
+    print(f"{i + 1}. {puerto.device} - {puerto.description}")
+
+# Seleccionar puerto
+seleccion = input("\nEscribe el puerto (ejemplo COM9): ").strip().upper()
+
+try:
+    arduino = serial.Serial(
+        port=seleccion,
+        baudrate=BAUDIOS,
+        timeout=1
+    )
+
+    print(f"\nConectado correctamente a {seleccion}")
+    print("Esperando mensajes del Arduino...")
+    print("Presiona CTRL + C para salir.")
+    print("-" * 45)
+
+    time.sleep(2)
+    arduino.reset_input_buffer()
+
+    while True:
+        if arduino.in_waiting:
+            mensaje = arduino.readline().decode(
+                "utf-8", errors="replace"
+            ).strip()
+
+            if mensaje:
+                hora = time.strftime("%H:%M:%S")
+                print(f"[{hora}] ARDUINO: {mensaje}")
+
+except serial.SerialException as e:
+    print(f"\nERROR DE CONEXION: {e}")
+
+except KeyboardInterrupt:
+    print("\nMonitor detenido.")
+
+finally:
+    if 'arduino' in locals() and arduino.is_open:
+        arduino.close()
+        print("Puerto serial cerrado.")
