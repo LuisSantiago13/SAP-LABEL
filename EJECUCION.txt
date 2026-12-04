@@ -1,0 +1,18 @@
+pyinstaller LAPTOP.spec
+
+pyinstaller DESKTOP.spec
+
+pyinstaller DESKTOP_DUPLICADO.spec
+
+pyinstaller NICELABEL.spec
+
+pyinstaller union_completa_3.py
+
+
+pyinstaller DESKTOP1.spec
+
+
+py -m PyInstaller DESKTOP.spec
+
+
+py -m PyInstaller SAP_LABEL.spec
